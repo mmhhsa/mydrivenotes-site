@@ -1,0 +1,11 @@
+:root { color-scheme: light dark; --accent: #F26A21; }
+body { margin: 0; font-family: system-ui, "Segoe UI", Roboto, sans-serif; line-height: 1.6;
+  background: linear-gradient(160deg, #3a1d0e, #1c1410 60%); color: #f3ece7; min-height: 100vh; }
+main { max-width: 720px; margin: 0 auto; padding: 48px 24px 64px; }
+.logo { font-size: 40px; font-weight: 800; letter-spacing: 2px; margin: 0 0 8px; }
+.logo span { color: transparent; -webkit-text-stroke: 1.5px #f3ece7; }
+.card { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12);
+  border-radius: 16px; padding: 20px 24px; margin: 24px 0; }
+h2 { color: var(--accent); font-size: 14px; letter-spacing: 1.5px; text-transform: uppercase; margin: 0 0 8px; }
+a { color: var(--accent); }
+footer { margin-top: 40px; font-size: 14px; opacity: .7; }
